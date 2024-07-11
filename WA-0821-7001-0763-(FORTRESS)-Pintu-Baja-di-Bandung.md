@@ -2,7 +2,7 @@
 
 ![WA 0821 7001 0763 (FORTRESS) Pintu Baja di Bandung](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzJhcAHEUk23e1bv75l5ExlE1f2f1ERF9szddu5Fy8BZAN1bP7mEtChQrqkgj2eHM7hD4fa7oef5XiW-2By46ZUm3HX7lKI2K-fVpzoO7bu60R6ORfe0HxvFhJOSqcv3Tso41TiTnpUaZDPkvzoGco0Q9cGQvaGRyMkMkl1UQ9Q3QF6YvrlPEqOGky6Ok/w320-h320/Azalia-Pintu%20Fortress_11zon.png)
 
-"WA 0821 7001 0763 (FORTRESS) Pintu Baja di Bandung, Fortress Pintu Baja di Bekasi, Merk Pintu Baja di Ciamis, Pabrik Pintu Baja Fortress di Cirebon, Pintu Baja Double di Indramayu.
+WA 0821 7001 0763 (FORTRESS) Pintu Baja di Bandung, Fortress Pintu Baja di Bekasi, Merk Pintu Baja di Ciamis, Pabrik Pintu Baja Fortress di Cirebon, Pintu Baja Double di Indramayu.
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
 
@@ -34,4 +34,4 @@ Provinsi Banten Meliputi : Kab Lebak-Rangkasbitung, Kab Pandeglang, Kab Serang-C
 
 #pintubajadibandung #fortresspintubajadibekasi #merkpintubajadiciamis #pabrikpintubajafortressdicirebon #pintubajadoublediindramayu
 
-Pintu Baja di Bandung, Pintu Fortress di Bogor, Merk Pintu Baja Terbaik di Cianjur, Pintu Bahan Baja di Garut, Pintu Baja Fortress Urban di Karawang."
+Pintu Baja di Bandung, Pintu Fortress di Bogor, Merk Pintu Baja Terbaik di Cianjur, Pintu Bahan Baja di Garut, Pintu Baja Fortress Urban di Karawang.

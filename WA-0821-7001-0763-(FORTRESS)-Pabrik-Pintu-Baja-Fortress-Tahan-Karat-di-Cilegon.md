@@ -1,5 +1,5 @@
 # WA 0821 7001 0763 (FORTRESS) Pabrik Pintu Baja Fortress Tahan Karat di Cilegon
-![Azalia-Pintu Fortress (80)](https://github.com/user-attachments/assets/0d3a70e9-12e1-41ae-8430-778d3db075f5)
+![Azalia-Pintu Fortress (79)](https://github.com/user-attachments/assets/44fbba6d-2a22-49b0-abf7-1567892561b4)
 WA 0821 7001 0763 (FORTRESS) Pabrik Pintu Baja Fortress Tahan Karat di Cilegon, Pintu Baja Double Tahan Karat di Tangerang, Pintu Baja Jaya Baru Steel Tahan Karat di Bandung, Pintu Baja Jbs Fortress Tahan Karat di Bekasi, Pintu Baja Minimalis Tahan Karat di Ciamis.
 
 FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
